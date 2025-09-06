@@ -1,3 +1,3 @@
 # --- Backend ---
 dev:
-	uvicorn backend.app:app --reload
+	uvicorn backend.app:app --reload --env-file .env
